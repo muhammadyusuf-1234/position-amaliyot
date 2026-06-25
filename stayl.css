@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #1bbc9b;
+    position: relative;
+    min-height: 950px;
+}
+
+.sh {
+    height: 60px;
+    background-color: #1bbc9b;
+    text-align: center;
+    color: white;
+    line-height: 60px;
+}
+
+.sb {
+    position: absolute;
+    top: 60px;
+    left: 20px;
+    width: 250px;
+    background-color: #000000;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.sb h3 {
+    margin-bottom: 15px;
+}
+
+.sb ul {
+    list-style: none;
+}
+
+.sb ul li {
+    margin-bottom: 10px;
+}
+
+.sb ul li a {
+    color: #ecf0f1;
+    text-decoration: none;
+}
+
+.mc {
+    position: absolute;
+    top: 60px;
+    left: 290px;
+    right: 20px;
+}
+
+.cd {
+    position: relative;
+    height: 250px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    background-size: cover;
+    background-position: center;
+    border: 5px solid #00347d;
+}
+
+.c1 { background-image: url(./assets/photo_2026-06-25_14-05-23.jpg); }
+.c2 { background-image: url(./assets/photo_2026-06-25_14-06-18.jpg); }
+.c3 { background-image: url(./assets/photo_2026-06-25_14-05-23\ \(2\).jpg); }
+
+.bt {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #ff1900;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+.ft {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    background-color: #16a085;
+    color: white;
+    text-align: center;
+    line-height: 50px;
+}
